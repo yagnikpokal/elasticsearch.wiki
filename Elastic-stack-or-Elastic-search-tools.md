@@ -49,7 +49,7 @@ Applications:
 ![image](https://github.com/yagnikpokal/elasticsearch/assets/29862439/3fee52d9-9fd3-46e3-9c38-4ca108f77248)
 
 
-#Beats
+# Beats
 - A collection of data shippers that sends data into elastic search or log stash
 - Filebeat is used to collect data from the Kafka, MySQL, PostgreSQL, Redis, Nginx, etc
 - Other beats with example
