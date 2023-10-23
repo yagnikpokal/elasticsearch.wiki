@@ -1,12 +1,10 @@
-# Elastic search
-
-## What is elastic search?
+# What is elastic search?
 Elasticsearch is a free, open-source search and analytics engine.
 
-## What kind of websites uses it?
+# What kind of websites uses it?
 - e-commerce search engines, log analyses, search engines, content searching websites like news and media etc
 
-## Features of the elastic search
+# Features of the elastic search
 - Fast search
 - Fine-tuned relevancy
 - Powerful analytics
