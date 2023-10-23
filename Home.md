@@ -8,4 +8,8 @@ This repository is built to give a guide to the elastic search.
 
 3. ### [Elastic-stack](https://github.com/yagnikpokal/elasticsearch/wiki/Elastic-stack-or-Elastic-search-tools)
 
+4. ### [Elastic-data-sharding](https://github.com/yagnikpokal/elasticsearch/wiki/Elastic-data-sharding)
+
+5. ### Replication
+
 
