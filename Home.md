@@ -10,6 +10,6 @@ This repository is built to give a guide to the elastic search.
 
 4. ### [Elastic-data-sharding](https://github.com/yagnikpokal/elasticsearch/wiki/Elastic-data-sharding)
 
-5. ### Replication
+5. ### [Replication](https://github.com/yagnikpokal/elasticsearch/wiki/Replication)
 
 
