@@ -1,5 +1,6 @@
 # What is elastic search?
-Elasticsearch is a free, open-source search and analytics engine.
+- Elasticsearch is a free, open-source search and analytics engine.
+- Written in JAVA and built on the apache lucene
 
 # What kind of websites uses it?
 - e-commerce search engines, log analyses, search engines, content searching websites like news and media etc
