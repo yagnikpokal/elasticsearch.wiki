@@ -12,6 +12,7 @@ Data might be of
 - Horizontally scalable
 
 INPUT               -->>           logstash            -->>             output plugin (stashes)
+
 CSV, XML, JSON                     processing                           emails. Kafka, etc
 
 Use case
