@@ -21,7 +21,7 @@
 - JSON data storage
 - Restful API
 - Query DSL
-- Near real time search
+- Near real-time search
 
 ### Aggregation
 - Used to perform the analytics on the data
@@ -29,6 +29,11 @@
 
 ### Monitoring and management with Kibana
 - Kibana is used in conjunction with the elastic search to monitor and manage clusters, create visualization, and build a dashboard.
+- Can create a visual dashboard using pie charts, line charts, etc
+- Create a dashboard like a system admin, developers, management, etc
+
+![image](https://github.com/yagnikpokal/elasticsearch/assets/29862439/d11546b5-eb4d-490c-a394-15267024fced)
+
 
 ### Security
 - Elastic search includes features like controlling access to data, authentication, authorization, encryption, etc
