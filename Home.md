@@ -6,6 +6,6 @@ This repository is built to give a guide to the elastic search.
 
 2. ### [Real-time-use-cases-of-the-elastic-search](https://github.com/yagnikpokal/elasticsearch/wiki/Real-time-use-cases-of-the-elastic-search)
 
-3. ### [Elastic-stack-](https://github.com/yagnikpokal/elasticsearch/wiki/Elastic-stack-or-Elastic-search-tools)
+3. ### [Elastic-stack](https://github.com/yagnikpokal/elasticsearch/wiki/Elastic-stack-or-Elastic-search-tools)
 
-4. ###
+
