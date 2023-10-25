@@ -1,7 +1,10 @@
 # Mapping of elastic search with relational database
 Index    = Table
+
 Mapping  = schema
+
 Field    = Column
+
 Document = Row
 
 # Cluster
