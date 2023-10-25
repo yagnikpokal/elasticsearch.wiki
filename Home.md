@@ -12,4 +12,6 @@ This repository is built to give a guide to the elastic search.
 
 5. ### [Replication](https://github.com/yagnikpokal/elasticsearch/wiki/Replication)
 
+6. ### [Elastic-search-terminology](https://github.com/yagnikpokal/elasticsearch/wiki/Elastic-search-terminology)
+
 
