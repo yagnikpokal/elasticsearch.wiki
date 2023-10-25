@@ -4,6 +4,19 @@
 # Kibana
 - Kibana is a source-available data visualization dashboard software for Elasticsearch.
 - Can create a pi chart, line chart etc
+- Search engine
+- Free and open source
+- Full text search
+- Scalable horizontal and vertical
+- Inverted index
+- Schema free
+- Json
+
+# Apache lucene
+- Search liobrary (IR)
+- Free
+- Open source
+- Inverted index
 
 # Logstash
 - Data processing pipeline data might be of
